@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Task\\APA201\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|c:\\users\\user\\desktop\\task\\apa201\\apa201\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|solutionrelative:apa201\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|c:\\users\\user\\desktop\\task\\apa201\\apa201\\data\\movie.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|solutionrelative:apa201\\data\\movie.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|c:\\users\\user\\desktop\\task\\apa201\\apa201\\services\\moviemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|solutionrelative:apa201\\services\\moviemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|c:\\users\\user\\desktop\\task\\apa201\\apa201\\interfaces\\iplayable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|solutionrelative:apa201\\interfaces\\iplayable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|c:\\users\\user\\desktop\\task\\apa201\\apa201\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|solutionrelative:apa201\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|c:\\users\\user\\desktop\\task\\apa201\\apa201\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|solutionrelative:apa201\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|c:\\users\\user\\desktop\\task\\apa201\\apa201\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FA061D8-905F-49A9-99D9-FAB7913E5770}|APA201\\APA201.csproj|solutionrelative:apa201\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Program.cs",
+              "RelativeDocumentMoniker": "APA201\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Program.cs",
+              "RelativeToolTip": "APA201\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:54:22.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovieManager.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Services\\MovieManager.cs",
+              "RelativeDocumentMoniker": "APA201\\Services\\MovieManager.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Services\\MovieManager.cs",
+              "RelativeToolTip": "APA201\\Services\\MovieManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:54:21.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "movie.json",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Data\\movie.json",
+              "RelativeDocumentMoniker": "APA201\\Data\\movie.json",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Data\\movie.json",
+              "RelativeToolTip": "APA201\\Data\\movie.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T11:54:20.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPlayable.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Interfaces\\IPlayable.cs",
+              "RelativeDocumentMoniker": "APA201\\Interfaces\\IPlayable.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Interfaces\\IPlayable.cs",
+              "RelativeToolTip": "APA201\\Interfaces\\IPlayable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:54:19.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "APA201\\Models\\Genre.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Models\\Genre.cs",
+              "RelativeToolTip": "APA201\\Models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:54:18.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "APA201\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Models\\Movie.cs",
+              "RelativeToolTip": "APA201\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:54:10.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Media.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Models\\Media.cs",
+              "RelativeDocumentMoniker": "APA201\\Models\\Media.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Task\\APA201\\APA201\\Models\\Media.cs",
+              "RelativeToolTip": "APA201\\Models\\Media.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:54:09.233Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "Genre": 5,
+    "Watched": true,
+    "Title": "Titanic",
+    "Year": 1997
+  },
+  {
+    "Genre": 4,
+    "Watched": true,
+    "Title": "Inception",
+    "Year": 2010
+  },
+  {
+    "Genre": 1,
+    "Watched": false,
+    "Title": "Bu Seherde",
+    "Year": 2010
+  }
+]
